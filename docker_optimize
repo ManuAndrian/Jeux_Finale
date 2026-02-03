@@ -1,0 +1,23 @@
+FROM php:8.2-cli
+
+# Dépendances système
+RUN apt-get update && apt-get install -y \
+    git \
+    unzip \
+    curl \
+    libzip-dev \
+    libpq-dev \
+    && docker-php-ext-install zip pdo pdo_pgsql
+
+
+RUN apt-get update && apt-get install -y unzip git autoconf libtool pkg-config \
+    && pecl install grpc \
+    && docker-php-ext-enable grpc
+
+
+# Installer Composer (méthode stable)
+RUN curl -sS https://getcomposer.org/installer | php -- \
+    --install-dir=/usr/local/bin \
+    --filename=composer
+
+WORKDIR /var/www

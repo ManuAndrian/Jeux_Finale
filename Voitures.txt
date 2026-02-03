@@ -1,0 +1,78 @@
+1-
+annee 2024 (number) dateAjout 31 janvier 2026 à 00:00:00 UTC+3 (timestamp) idUtilisateur "8uimt9mVUsbXTckHFQ4tPc0vbaf1" (string) marque "Jeep" (string) matricule "SUV-777" (string) modele "SUV"
+
+    2-
+    annee
+    2022
+    (number)
+
+    dateAjout
+    15 février 2026 à 00:00:00 UTC+3
+    (timestamp)
+
+    idUtilisateur
+    "8uimt9mVUsbXTckHFQ4tPc0vbaf1"
+    (string)
+
+    marque
+    "Toyota"
+    (string)
+
+    matricule
+    "HATCH-234"
+    (string)
+
+    modele
+    "Hatchback"
+    (string)
+
+3-
+annee
+2021
+(number)
+
+dateAjout
+20 février 2026 à 00:00:00 UTC+3
+(timestamp)
+
+idUtilisateur
+"8uimt9mVUsbXTckHFQ4tPc0vbaf1"
+(string)
+
+marque
+"Kia"
+(string)
+
+matricule
+"MINI-908"
+(string)
+
+modele
+"Minivan"
+(string)
+
+4-
+annee
+2021
+(number)
+
+dateAjout
+20 février 2026 à 00:00:00 UTC+3
+(timestamp)
+
+idUtilisateur
+"8uimt9mVUsbXTckHFQ4tPc0vbaf1"
+(string)
+
+marque
+"Honda"
+(string)
+
+matricule
+"CIV-908"
+(string)
+
+modele
+"Civic"
+(string)
+
